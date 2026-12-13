@@ -8,6 +8,8 @@
 
 <p align="center"><a href="https://github.com/ISdook/anitrack/releases/latest"><b>Download the latest release</b></a></p>
 
+<p align="center"><img src="docs/screenshots/themes.png" alt="The Themes screen: openings and endings in episode order with their official releases" width="900"></p>
+
 ## Contents
 
 - [Features](#features)
@@ -44,6 +46,8 @@ Good to know:
 
 ### 1. Add your anime (Library)
 
+<p align="center"><img src="docs/screenshots/library.png" alt="The Library screen" width="900"></p>
+
 - Pick **AniList** or **MyAnimeList** and type your public username to load your list.
 - Filter by status (Watching, Completed, On Hold, Plan to Watch, Dropped) and by type (TV, TV Short, ONA, OVA, Special, Movie), and sort by list order, A to Z, popularity or episodes.
 - Use the **season filter** to see one season's anime, either only the ones in your list or all of them, with your status marked.
@@ -60,6 +64,8 @@ Good to know:
 
 ### 3. Make the playlist (Export)
 
+<p align="center"><img src="docs/screenshots/export.png" alt="The Export screen" width="900"></p>
+
 - Choose **Spotify**, **YouTube** or **Apple Music**, and make a new playlist or add to one you have.
 - With no account at all, copy an "Artist - Title" song list, save a CSV, or open a temporary YouTube queue (up to 50 videos per link).
 - If some songs are still Needs Review, AniTrack asks whether to check them first or add them anyway.
@@ -67,6 +73,8 @@ Good to know:
 ## Connecting your music services
 
 Finding songs needs no account: AniTrack uses Apple's free public catalog. You only connect a service to make playlists in it. The **Connections** screen has a button for each one, shows what it needs, and says whether it's connected.
+
+<p align="center"><img src="docs/screenshots/connections.png" alt="The Connections screen" width="900"></p>
 
 <details>
 <summary><b>Spotify</b></summary>
@@ -113,7 +121,10 @@ MyAnimeList lists load from MAL's own list page, then MAL's official API, then J
 
 ## Settings
 
+<p align="center"><img src="docs/screenshots/settings.png" alt="The Appearance & Style section of Settings" width="900"></p>
+
 Settings has six sections:
+
 
 - **Accounts & Connections:** see and manage every connected service.
 - **Appearance & Style:** Dark or OLED, smooth animations, reduced blur for older graphics chips, and the cover-art glow.
@@ -123,6 +134,8 @@ Settings has six sections:
 - **Cache & Diagnostics:** how much is saved, export or import the cache, clear out-of-date items, logs, and a **Test connections** button.
 
 Press **Ctrl+Shift+D** anywhere to open the **Performance & API** drawer, which shows request times, cache hits and each service's rate limits, live.
+
+<p align="center"><img src="docs/screenshots/debug-drawer.png" alt="The Performance & API drawer" width="900"></p>
 
 ## Updates, logs and your data
 
