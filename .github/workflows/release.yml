@@ -1,0 +1,92 @@
+name: Release AniTrack
+# Builds AniTrack.exe from the private source repository and publishes it here as a release.
+# Run it from the Actions tab (Run workflow). Leave the tag empty to only build and download
+# the "AniTrack-portable" artifact.
+#
+# One-time setup (Settings > Secrets and variables > Actions):
+#   - Secret SOURCE_TOKEN: a fine-grained token with read-only "Contents" access to the source repository.
+#   - Variable SOURCE_REPO (optional): the source repository, e.g. ISdook/anitrack-src. Defaults to ISdook/anitrack-old.
+#   - Optional, for ready-made Connect buttons: variables VITE_SPOTIFY_CLIENT_ID, VITE_GOOGLE_CLIENT_ID
+#     and secret VITE_GOOGLE_CLIENT_SECRET.
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Release tag, e.g. v1.0.0. Must match the version in the source. Leave empty to only build."
+        required: false
+        default: ""
+      source_ref:
+        description: "Branch, tag or commit of the source to build"
+        required: false
+        default: "main"
+concurrency:
+  group: release
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    env:
+      SOURCE_REPO: ${{ vars.SOURCE_REPO != '' && vars.SOURCE_REPO || 'ISdook/anitrack-old' }}
+    steps:
+      - name: Check the source token
+        shell: pwsh
+        env:
+          SOURCE_TOKEN: ${{ secrets.SOURCE_TOKEN }}
+        run: |
+          if (-not $env:SOURCE_TOKEN) { throw "Add the SOURCE_TOKEN secret first (Settings > Secrets and variables > Actions)." }
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ env.SOURCE_REPO }}
+          ref: ${{ inputs.source_ref }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          persist-credentials: false
+      - name: Check the version
+        if: inputs.release_tag != ''
+        shell: pwsh
+        env:
+          TAG: ${{ inputs.release_tag }}
+        run: |
+          $v = (Get-Content package.json -Raw | ConvertFrom-Json).version
+          if ($env:TAG.TrimStart('v') -ne $v) { throw "The tag $env:TAG doesn't match the source version $v." }
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+      - run: npm ci
+      - run: npm test
+      - run: npm run tauri build -- --no-bundle
+        env:
+          VITE_SPOTIFY_CLIENT_ID: ${{ vars.VITE_SPOTIFY_CLIENT_ID }}
+          VITE_GOOGLE_CLIENT_ID: ${{ vars.VITE_GOOGLE_CLIENT_ID }}
+          VITE_GOOGLE_CLIENT_SECRET: ${{ secrets.VITE_GOOGLE_CLIENT_SECRET }}
+      - name: Collect AniTrack.exe
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path out | Out-Null
+          Copy-Item src-tauri/target/release/anitrack.exe out/AniTrack.exe
+          Get-Item out/AniTrack.exe | Select-Object Name, Length
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AniTrack-portable
+          path: out/AniTrack.exe
+          if-no-files-found: error
+      - name: Publish release
+        if: inputs.release_tag != ''
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.release_tag }}
+        run: |
+          # The notes are this version's section of the source's CHANGELOG.md.
+          $v = $env:TAG.TrimStart('v')
+          $text = Get-Content CHANGELOG.md -Raw
+          $m = [regex]::Match($text, "(?ms)^## $([regex]::Escape($v)) [^\r\n]*\r?\n(.*?)(?=^## |\z)")
+          if (-not $m.Success) { throw "CHANGELOG.md has no section for $v" }
+          Set-Content -Path notes.md -Value $m.Groups[1].Value.Trim() -Encoding utf8
+          gh release create "$env:TAG" out/AniTrack.exe -R "${{ github.repository }}" --target "${{ github.sha }}" --title "AniTrack $env:TAG" --notes-file notes.md
