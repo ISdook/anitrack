@@ -4,17 +4,18 @@
 
 <h1 align="center">AniTrack</h1>
 
-<p align="center">Every anime opening and ending you've watched, in episode order, as a playlist of the official songs. For Windows.</p>
+<p align="center">Your anime and manga hub, and every opening and ending you've watched as a playlist of the official songs, in episode order. For Windows.</p>
 
 <p align="center"><a href="https://github.com/ISdook/anitrack/releases/latest"><b>Download the latest release</b></a></p>
-
-<p align="center"><img src="docs/screenshots/themes.png" alt="The Themes screen: openings and endings in episode order with their official releases" width="900"></p>
 
 ## Contents
 
 - [Features](#features)
 - [Download and run](#download-and-run)
-- [How to use it](#how-to-use-it)
+- [Anime Hub](#anime-hub)
+- [MAL Studio](#mal-studio)
+- [How to use it (OP + ED)](#how-to-use-it-op--ed)
+- [Connecting your anime accounts](#connecting-your-anime-accounts)
 - [Connecting your music services](#connecting-your-music-services)
 - [Settings](#settings)
 - [Updates, logs and your data](#updates-logs-and-your-data)
@@ -22,8 +23,17 @@
 
 ## Features
 
-- **Your list, from anywhere:** load AniList or MyAnimeList by username, import a MyAnimeList export file, or paste anime links and IDs.
-- **Every opening and ending:** gathered from AnimeThemes, Jikan and MyAnimeList, then sorted in strict episode order, openings before endings.
+AniTrack 2.0 has two modes, switched at the top of the sidebar: **Anime Hub** and **OP + ED**.
+
+- **Anime Hub:** discover, rank, schedule and track anime and manga, with your AniList, MyAnimeList, MangaBaka and AnimeSchedule lists in one place and kept in step.
+- **Weekly schedule:** what airs each day in your time zone, with live countdowns, Sub, Dub and Raw times, delay badges and streaming links.
+- **MAL Studio:** design a MyAnimeList list style and profile with no code, with a live preview, image hosting on Catbox and video-to-animation conversion on your PC.
+- **Quick search:** press **Ctrl+K** anywhere to find anime, manga, today's schedule, characters, staff, settings and openings or endings.
+
+OP + ED, the playlist side, works as before:
+
+- **Your list, from anywhere:** once you sign in to AniList or MyAnimeList, the Library fills itself from that account. You can still load any public list by username, import a MyAnimeList export file, or paste anime links and IDs.
+- **Every opening and ending:** gathered from AnimeThemes and MyAnimeList (its own pages and its public data through Tenrai), then sorted in strict episode order, openings before endings.
 - **Official songs only:** the singer's own release first, then the official soundtrack. Covers, karaoke, instrumentals and remixes are never matched.
 - **Needs Review:** anything AniTrack isn't sure about is set aside, so you can listen to a preview and confirm it or pick another.
 - **Export anywhere:** Spotify, YouTube or Apple Music playlists, a copyable song list, or a CSV that opens correctly in Excel.
@@ -42,19 +52,46 @@ Good to know:
 - The exe isn't code-signed, so Windows SmartScreen may say "Windows protected your PC". Click **More info**, then **Run anyway**.
 - Pin it to the taskbar or make a desktop shortcut as usual. The icon is built into the exe.
 
-## How to use it
+## Anime Hub
+
+Pick **Anime Hub** at the top of the sidebar. Browsing needs no account; signing in lets you edit your lists (see [Connecting your anime accounts](#connecting-your-anime-accounts)).
+
+- **Discover:** This Season and Next Season laid out like MyAnimeList's seasonal page, in TV, ONA, OVA, Movie and Special sections, plus Trending, Top Rated, Upcoming and Search, for anime or manga. Narrow it with genre, format, season and year, status, studio and sort order, and click any genre chip elsewhere to open Discover filtered by it. Manga searches use MangaBaka.
+- **Preferred site, scores and 18+:** pick MyAnimeList or AniList as your preferred site in Settings → Hub preferences, and it comes first in every switch and link. Pick which score covers and pages show first: MyAnimeList or AniList for anime, and MyAnimeList, AniList or MangaBaka for manga. 18+ titles (rated Rx or R+, as on MyAnimeList) are hidden until you turn that off.
+- **Rankings:** Top Airing, Top Upcoming, Top Movies, Most Popular, Top Rated and Top Manga, from MyAnimeList or AniList.
+- **Schedule:** a week grid like AnimeSchedule.net's, with today highlighted, in your local time and your choice of 12-hour or 24-hour clock. Switch weeks, pick All, Sub, Dub or Raw, and open **Filters** to include or exclude genres, streaming services, media types and sources, hide Chinese and donghua, kids' or 18+ shows, or show only what you're watching or plan to watch. Badges mark Delayed, Premiere, Finale and Airing episodes, and **+1 Ep** updates every list you're signed in to. Without AnimeSchedule, times come from AniList's airing schedule.
+- **My List:** your anime and manga from AniList, MyAnimeList, MangaBaka and AnimeSchedule as one list, in a cover grid or a compact table with the cover size you pick. Add one episode or chapter, set the score and status, count rewatches and keep notes, and every change goes to each signed-in service. With two or more lists signed in, **Sync** sends the newest changes both ways, and **Keep in sync** does it after each load and every 15 minutes while AniTrack is open.
+- **Imports:** **Import MAL → AniList** and **Import AniList → MAL** copy your list across, with a progress bar and a count of imported, updated and skipped or unmatched entries. **Auto-Import from MAL** and **Auto-Import from AniList** send your list to AnimeSchedule. These buttons are in the Schedule header, the My List sync bar and Settings → Hub accounts.
+- **Activity:** your MyAnimeList or AniList updates, with a switch at the top. AniList adds notifications, reviews and forum threads.
+- **Profile and Friends:** your MyAnimeList or AniList profile in AniTrack's style, with animated avatars, About, stats and favorites, your friends, and a showcase of your favorite openings and endings. MyAnimeList profiles, friends and updates are read from MyAnimeList's own public pages.
+- **Details:** open any anime or manga for its banner, synopsis, MyAnimeList and AniList scores and ranks (plus MangaBaka's for manga), next-episode countdown, characters with their voice actors, staff, studios, related works grouped by relation, recommendations, reviews and trailer, all from AniList. Edit your list entry right there, jump to **View OPs & EDs**, or open it on MyAnimeList, AniList or MangaBaka. Characters, voice actors, staff and studios open in their own panels; a studio's page lists all its works, newest first, with each one marked as animation studio or producer. When AniList has nothing for a page, AniTrack shows MyAnimeList's instead and says so.
+- **Friends' scores:** the **Friends** tab on an anime or manga shows how the people you follow on AniList and your MyAnimeList friends rated it, with their average. MyAnimeList friends with private lists are skipped.
+
+## MAL Studio
+
+Open **Studio** in Anime Hub. It has three tabs, each with your controls on one side and a live preview on the other.
+
+- **List design:** start from a template (Dark Glass Banner, Minimalist OLED Glass, Card Grid, Compact Clean or Sakura Soft Glass), **Browse templates**, or bring in someone's design by link (GitHub, Gist, Pastebin or a MyAnimeList club page) or by pasting its CSS. AniTrack turns the design's images into drop zones, its colors into color pickers with opacity sliders, and its fonts into a font list. The preview is modeled on MyAnimeList's Modern list layout.
+- **Images and video:** drop an image to upload it to [Catbox](https://catbox.moe) (add your Catbox userhash under **Studio settings** at the top of the Studio to keep the uploads in your account). Drop an MP4, WebM or MOV video to trim it, choose the frames per second and size, and turn it into a looping animated WebP or GIF on your PC. If ffmpeg is installed AniTrack can use it, but it isn't needed.
+- **Export:** **Copy CSS & open MAL** copies the design and opens MyAnimeList's list style page. **Open MAL & Auto-Fill CSS** opens that page in an AniTrack window and puts the CSS into the style box for you; you check it and press Save yourself. Only the values you changed are rewritten, and the original author's credits stay in.
+- **About Me:** build a MyAnimeList About Me from blocks (headings, text, images, links, dividers, spoilers and quotes), see it as MyAnimeList will show it, and copy the BBCode.
+- **AniList bio:** write your AniList bio in its markdown with a preview that shows links, centred blocks, pictures and animated GIFs the way AniList does, pick your profile color, and save it straight to AniList when you're signed in. An uploaded picture goes into the bio at the cursor by itself, and **Link** asks for the text and the address.
+
+## How to use it (OP + ED)
 
 ### 1. Add your anime (Library)
 
 <p align="center"><img src="docs/screenshots/library.png" alt="The Library screen" width="900"></p>
 
-- Pick **AniList** or **MyAnimeList** and type your public username to load your list.
+- Signed in to AniList or MyAnimeList? Your list loads by itself, and the **Use your AniList list** or **Use your MyAnimeList list** button loads it again. Otherwise pick **AniList** or **MyAnimeList** and type any public username.
 - Filter by status (Watching, Completed, On Hold, Plan to Watch, Dropped) and by type (TV, TV Short, ONA, OVA, Special, Movie), and sort by list order, A to Z, popularity or episodes.
 - Use the **season filter** to see one season's anime, either only the ones in your list or all of them, with your status marked.
 - Search for any anime to add it, or paste MyAnimeList or AniList links or ID numbers, several at once. This is the most reliable way to add anime from MyAnimeList.
 - No connection to MyAnimeList? Import its export file instead.
 
 ### 2. Pick your songs (Themes)
+
+<p align="center"><img src="docs/screenshots/themes.png" alt="The Themes screen: openings and endings in episode order with their official releases" width="900"></p>
 
 - Each anime's openings and endings are listed in episode order, with the matched release, its artwork and a ▶ preview.
 - Pills show how sure the match is: **Official Artist**, **Official OST**, **Needs Review** or **Not found**.
@@ -70,6 +107,55 @@ Good to know:
 - With no account at all, copy an "Artist - Title" song list, save a CSV, or open a temporary YouTube queue (up to 50 videos per link).
 - If some songs are still Needs Review, AniTrack asks whether to check them first or add them anyway.
 
+## Connecting your anime accounts
+
+Everything in Anime Hub can be browsed without an account. Signing in lets AniTrack read and change your own lists. Sign in under **Settings → Hub accounts**. Each service needs a free app of your own, registered once; **Set up** on its card shows that service's steps, its exact redirect address with a copy button, and the boxes for its keys, with **Save** and **Connect** right there. Tokens and keys stay on your PC.
+
+<details>
+<summary><b>AniList</b></summary>
+
+1. At https://anilist.co/settings/developer, create a client with the redirect URL `http://localhost:14535/callback`.
+2. Paste its Client ID and Client Secret into AniTrack and press **Connect** on the AniList card.
+
+If the sign-in page can't reach AniTrack, use **Or sign in with a PIN** in AniList's setup: register `https://anilist.co/api/v2/oauth/pin` as the redirect URL instead, sign in, and paste the token AniList shows. An AniList sign-in lasts a year. AniTrack follows AniList's rate limits and waits when asked.
+
+</details>
+
+<details>
+<summary><b>MyAnimeList</b></summary>
+
+1. At https://myanimelist.net/apiconfig, create an app of type "other" with the redirect URL `http://localhost:14536/callback`.
+2. Paste its Client ID (and the Client Secret if MyAnimeList gave you one) into AniTrack and press **Connect** on the MyAnimeList card.
+
+AniTrack renews the sign-in by itself. Rankings, seasons, suggestions, search and your stats come from MyAnimeList's official API, and MyAnimeList entries are filled in with AniList details where it helps.
+
+</details>
+
+<details>
+<summary><b>AnimeSchedule</b></summary>
+
+AnimeSchedule gives Sub, Dub and Raw times, delays and streaming links for the Schedule.
+
+- **Sign in:** in your AnimeSchedule account settings, open the **API** tab and create an application with the redirect URL `http://localhost:14537/callback` and the `animelist` scope. Paste its Client ID and Client Secret into AniTrack and press **Connect**. A sign-in lasts an hour and is renewed in the background; if it can't be, AniTrack asks you to sign in again.
+- **Or only read:** paste an AnimeSchedule API key instead, for the schedule without list changes.
+- **Or nothing:** without either, the Schedule uses AniList's airing times.
+
+API details are in the [AnimeSchedule API documentation](https://animeschedule.net/api/v3/documentation).
+
+</details>
+
+<details>
+<summary><b>MangaBaka</b></summary>
+
+MangaBaka is where manga search and manga scores come from, and signing in adds your MangaBaka library to My List.
+
+- **Sign in:** at https://mangabaka.org/my/apps/new, create a **Native App** with the redirect URL `http://127.0.0.1:14538/callback`. Paste its Client ID into AniTrack and press **Connect** on the MangaBaka card. A sign-in lasts a week and is renewed in the background.
+- **Or a personal access token:** create one in your MangaBaka settings and paste it under **Or use a personal access token** in MangaBaka's setup.
+
+Searching and reading manga needs no account.
+
+</details>
+
 ## Connecting your music services
 
 Finding songs needs no account: AniTrack uses Apple's free public catalog. You only connect a service to make playlists in it. The **Connections** screen has a button for each one, shows what it needs, and says whether it's connected.
@@ -83,7 +169,7 @@ Spotify only lets each developer app have 5 listed users, and the account that o
 
 1. Create an app at https://developer.spotify.com/dashboard, with the redirect URI AniTrack shows (`http://127.0.0.1:14530/callback`) and the Web API ticked.
 2. Copy the app's Client ID into AniTrack.
-3. In the dashboard, open your app's **User Management** tab and add the name and email of the Spotify account you'll connect. Without this, Spotify answers "HTTP 403".
+3. Only if you'll connect a Spotify account other than the one that owns the app: open your app's **User Management** tab in the dashboard and add that account's name and email. Without it, Spotify answers "HTTP 403" for that account. The account that owns the app needs no entry here.
 4. Press **Connect Spotify** and agree in the page that opens.
 
 With Spotify connected, it is only asked for songs Apple's catalog doesn't have, and to turn matches into Spotify tracks at export time. If Spotify says to wait, AniTrack pauses Spotify, keeps everything found so far, and tries again by itself when the wait is over.
@@ -95,7 +181,7 @@ With Spotify connected, it is only asked for songs Apple's catalog doesn't have,
 
 Make a free Google OAuth client in Google Cloud, with the YouTube Data API v3 enabled. The YouTube card on the Connections screen walks you through it. Paste its Client ID and secret, press **Connect Google**, and type the code AniTrack shows at google.com/device. Then pick one of your playlists or make a new one, and the official videos are added in order.
 
-YouTube allows about 200 videos to be added per day. The rest wait until midnight Pacific time. If Google says "Access blocked: has not completed the Google verification process", add your Google account under **OAuth consent screen → Test users** in your Google Cloud project.
+YouTube allows about 200 videos to be added per day. The rest wait until midnight Pacific time. Searching YouTube for a video (its `search.list` call) has its own, separate limit of 100 searches a day, so AniTrack uses the videos it already knows first and searches only when it must. If Google says "Access blocked: has not completed the Google verification process", add your Google account under **OAuth consent screen → Test users** in your Google Cloud project.
 
 </details>
 
@@ -115,7 +201,7 @@ Only songs found in Apple's catalog can be added. A song that isn't in your coun
 <details>
 <summary><b>MyAnimeList</b></summary>
 
-MyAnimeList lists load from MAL's own list page, then MAL's official API, then Jikan. Adding a free MAL client ID on the Connections screen makes this more reliable and fills gaps when an opening or ending is missing elsewhere.
+MyAnimeList lists load from MAL's own list page, then MAL's official API. Adding a free MAL client ID on the Connections screen makes this more reliable and fills gaps when an opening or ending is missing elsewhere.
 
 </details>
 
@@ -123,17 +209,19 @@ MyAnimeList lists load from MAL's own list page, then MAL's official API, then J
 
 <p align="center"><img src="docs/screenshots/settings.png" alt="The Appearance & Style section of Settings" width="900"></p>
 
-Settings has six sections:
+Settings is grouped into General, OP + ED and Anime Hub:
 
-
-- **Accounts & Connections:** see and manage every connected service.
-- **Appearance & Style:** Dark or OLED, smooth animations, reduced blur for older graphics chips, and the cover-art glow.
+- **Music accounts:** see and manage Spotify, Apple Music and YouTube.
+- **Hub accounts:** sign in to AniList, MyAnimeList, MangaBaka and AnimeSchedule, each with its own **Set up** panel for its keys, and run the list imports.
+- **Hub preferences:** preferred site, the anime score and the manga score, hiding 18+ titles, cover size and the MAL Studio layout.
+- **Hub limits & health:** where MyAnimeList's public data comes from (Tenrai, or Jikan if it returns), and each anime service's limits and whether it answers.
+- **Appearance & Style:** Dark or OLED, smooth animations, reduced blur for older graphics chips, the cover-art glow, and the order of each sidebar (drag the pages, or use the arrows).
 - **Theme Matching & Sorting:** full-length or TV-size songs, the official soundtrack fallback, a Standard or Strict cover filter, and which list statuses the Library starts on.
 - **Search Speed & API Limits:** Smart Lazy (look up only the songs on screen) or Preload, the Apple storefront, and a speed setting with a Safe Mode.
 - **Playlist & Export Defaults:** create new or add to existing, skip duplicates, and a playlist name template.
 - **Cache & Diagnostics:** how much is saved, export or import the cache, clear out-of-date items, logs, and a **Test connections** button.
 
-Press **Ctrl+Shift+D** anywhere to open the **Performance & API** drawer, which shows request times, cache hits and each service's rate limits, live.
+Press **Ctrl+Shift+D** anywhere to open the **Performance & API** drawer. It shows request times, cache hit rates and each service's rate limits live, for the music services and for AniList, MyAnimeList, MangaBaka, AnimeSchedule and Catbox, including the rate-limit headers each service last sent.
 
 <p align="center"><img src="docs/screenshots/debug-drawer.png" alt="The Performance & API drawer" width="900"></p>
 
@@ -145,4 +233,36 @@ Press **Ctrl+Shift+D** anywhere to open the **Performance & API** drawer, which 
 
 ## License
 
-AniTrack is released under the [MIT License](LICENSE).
+AniTrack is released under the MIT License. The full text, also in [LICENSE](LICENSE):
+
+```
+MIT License
+
+Copyright (c) 2026 ISdook
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+AniTrack uses data from AniList, MyAnimeList, Tenrai, MangaBaka, AnimeThemes and AnimeSchedule, and isn't affiliated with any of them. Their data stays under their own terms.
+
+Credits:
+- MyAnimeList's public data without keys comes through Tenrai (api.tenrai.org), which answers like Jikan. Jikan's public service closed on 1 October 2026; it can still be picked in Settings → Hub limits & health if it comes back. Profiles, friends and list updates are read from MyAnimeList's own pages.
+- Manga data comes from [MangaBaka](https://mangabaka.org) and its sources.
+- MAL Studio's theme gallery loads themes from [Theme Customiser](https://valeriolyndon.github.io/Theme-Customiser/) by Valerio Lyndon and their authors' own files when you open it; each theme keeps its author's credit.
+- Streaming service icons are from [Simple Icons](https://simpleicons.org) (CC0).
