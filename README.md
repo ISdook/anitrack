@@ -4,7 +4,7 @@
 
 <h1 align="center">AniTrack</h1>
 
-<p align="center">Your anime and manga hub, and every opening and ending you've watched as a playlist of the official songs, in episode order. For Windows.</p>
+<p align="center">Your anime and manga hub, and every opening and ending you've watched as a playlist of the official songs, in episode order. Turn on TV to follow shows and movies with Trakt too. For Windows.</p>
 
 <p align="center"><a href="https://github.com/ISdook/anitrack/releases/latest"><b>Download the latest release</b></a></p>
 
@@ -14,6 +14,7 @@
 - [Download and run](#download-and-run)
 - [Anime Hub](#anime-hub)
 - [MAL Studio](#mal-studio)
+- [TV (Trakt)](#tv-trakt)
 - [How to use it (OP + ED)](#how-to-use-it-op--ed)
 - [Connecting your anime accounts](#connecting-your-anime-accounts)
 - [Connecting your music services](#connecting-your-music-services)
@@ -23,11 +24,12 @@
 
 ## Features
 
-AniTrack 2.0 has two modes, switched at the top of the sidebar: **Anime Hub** and **OP + ED**.
+AniTrack 2.0 has two modes, switched at the top of the sidebar: **Anime Hub** and **OP + ED**. A third, **TV**, shows up there once you turn it on in Settings.
 
 - **Anime Hub:** discover, rank, schedule and track anime and manga, with your AniList, MyAnimeList, MangaBaka and AnimeSchedule lists in one place and kept in step.
 - **Weekly schedule:** what airs each day in your time zone, with live countdowns, Sub, Dub and Raw times, delay badges and streaming links.
 - **MAL Studio:** design a MyAnimeList list style and profile with no code, with a live preview, image hosting on Catbox and video-to-animation conversion on your PC.
+- **TV (optional):** your shows and movies from Trakt: what's trending, Up Next, a calendar of new episodes, your watchlist, history, ratings and lists, and check-ins. Off until you turn it on.
 - **Quick search:** press **Ctrl+K** anywhere to find anime, manga, today's schedule, characters, staff, settings and openings or endings.
 
 OP + ED, the playlist side, works as before:
@@ -62,9 +64,14 @@ Pick **Anime Hub** at the top of the sidebar. Browsing needs no account; signing
 - **Schedule:** a week grid like AnimeSchedule.net's, with today highlighted, in your local time and your choice of 12-hour or 24-hour clock. Switch weeks, pick All, Sub, Dub or Raw, and open **Filters** to include or exclude genres, streaming services, media types and sources, hide Chinese and donghua, kids' or 18+ shows, or show only what you're watching or plan to watch. Badges mark Delayed, Premiere, Finale and Airing episodes, and **+1 Ep** updates every list you're signed in to. Without AnimeSchedule, times come from AniList's airing schedule.
 - **My List:** your anime and manga from AniList, MyAnimeList, MangaBaka and AnimeSchedule as one list, in a cover grid or a compact table with the cover size you pick. Add one episode or chapter, set the score and status, count rewatches and keep notes, and every change goes to each signed-in service. With two or more lists signed in, **Sync** sends the newest changes both ways, and **Keep in sync** does it after each load and every 15 minutes while AniTrack is open.
 - **Imports:** **Import MAL → AniList** and **Import AniList → MAL** copy your list across, with a progress bar and a count of imported, updated and skipped or unmatched entries. **Auto-Import from MAL** and **Auto-Import from AniList** send your list to AnimeSchedule. These buttons are in the Schedule header, the My List sync bar and Settings → Hub accounts.
-- **Activity:** your MyAnimeList or AniList updates, with a switch at the top. AniList adds notifications, reviews and forum threads.
-- **Profile and Friends:** your MyAnimeList or AniList profile in AniTrack's style, with animated avatars, About, stats and favorites, your friends, and a showcase of your favorite openings and endings. MyAnimeList profiles, friends and updates are read from MyAnimeList's own public pages.
-- **Details:** open any anime or manga for its banner, synopsis, MyAnimeList and AniList scores and ranks (plus MangaBaka's for manga), next-episode countdown, characters with their voice actors, staff, studios, related works grouped by relation, recommendations, reviews and trailer, all from AniList. Edit your list entry right there, jump to **View OPs & EDs**, or open it on MyAnimeList, AniList or MangaBaka. Characters, voice actors, staff and studios open in their own panels; a studio's page lists all its works, newest first, with each one marked as animation studio or producer. When AniList has nothing for a page, AniTrack shows MyAnimeList's instead and says so.
+- **Activity:** your MyAnimeList or AniList updates, with a switch at the top and covers on every row. AniList adds notifications, reviews and forum threads. MyAnimeList's anime and manga reviews switch between **Global** (the newest reviews) and **Friends** (reviews by your 10 most recently online MyAnimeList friends, kept for six hours).
+- **Profile and Friends:** your MyAnimeList, AniList or MangaBaka profile in AniTrack's style, with animated avatars, About, stats and favorites, and your friends. Choose which of the three the Profile switch offers in Settings → Hub preferences; with one on, the switch is hidden. MyAnimeList profiles, yours and your friends', are read from MyAnimeList's own public pages:
+  - **Last updates** with covers, and each status (Watching, Completed, On-Hold, Dropped, Plan to Watch) opens that part of the list with covers.
+  - **Favorites:** anime, manga, characters, people and companies, each opening its own page.
+  - **About Me** for friends as well as yourself, and friend tiles shaped like MyAnimeList's.
+- **Favorite OPs & EDs:** a section on your profile with each song as a poster and a play button for a 30-second preview. Add anime on the OP + ED Library, wait for their songs on Themes, then press **Pick songs** here and tick the ones you like; drag the cards to reorder them. The list is kept on your PC only.
+- **Covers without extra waiting:** when a MyAnimeList feed leaves a cover out, AniTrack uses one it already has, then asks AniList for many at once, and only then MyAnimeList's public data, and only while those services have room to spare.
+- **Details:** open any anime or manga for its banner, synopsis, MyAnimeList and AniList scores and ranks (plus MangaBaka's for manga), next-episode countdown, characters with their voice actors, staff, studios, related works grouped by relation, recommendations, reviews and trailer, all from AniList. Edit your list entry right there, jump to **View OPs & EDs**, or open it on MyAnimeList, AniList or MangaBaka. Manga pages add MangaBaka's **Readers also like**. Characters, voice actors, staff and studios open in their own panels; a studio's page lists all its works, newest first, with each one marked as animation studio or producer. When AniList has nothing for a page, AniTrack shows MyAnimeList's instead and says so.
 - **Friends' scores:** the **Friends** tab on an anime or manga shows how the people you follow on AniList and your MyAnimeList friends rated it, with their average. MyAnimeList friends with private lists are skipped.
 
 ## MAL Studio
@@ -76,6 +83,25 @@ Open **Studio** in Anime Hub. It has three tabs, each with your controls on one 
 - **Export:** **Copy CSS & open MAL** copies the design and opens MyAnimeList's list style page. **Open MAL & Auto-Fill CSS** opens that page in an AniTrack window and puts the CSS into the style box for you; you check it and press Save yourself. Only the values you changed are rewritten, and the original author's credits stay in.
 - **About Me:** build a MyAnimeList About Me from blocks (headings, text, images, links, dividers, spoilers and quotes), see it as MyAnimeList will show it, and copy the BBCode.
 - **AniList bio:** write your AniList bio in its markdown with a preview that shows links, centred blocks, pictures and animated GIFs the way AniList does, pick your profile color, and save it straight to AniList when you're signed in. An uploaded picture goes into the bio at the cursor by itself, and **Link** asks for the text and the address.
+
+## TV (Trakt)
+
+TV is off by default. Turn it on in **Settings → TV and Trakt**, and **TV** appears next to Anime Hub and OP + ED at the top of the sidebar. While it's off, AniTrack sends nothing to Trakt.
+
+- **Browse:** Trending, Popular, Most anticipated, Most recommended and (signed in) For you, for shows or movies, plus search.
+- **Up Next:** the next episode of each show you're watching, with how far you are, **Mark watched** and **Check in**.
+- **Calendar:** new episodes of your shows, or all premieres, and movie releases, for the next 7, 14 or 31 days, in your time zone.
+- **Watchlist, History, Collection, Ratings and Lists:** your own Trakt lists. History lets you remove a single play.
+- **People and My Trakt:** your friends, the people you follow and your followers, with what each is watching now and watched last, and your profile. Trakt keeps detailed stats for VIP members only, so those show only on VIP accounts.
+- **Each show or movie:** banner, overview, seasons and episodes, cast and crew, related titles and the trailer. Add it to your watchlist, collection or a list, mark it (or an episode or season) watched, rate it 1 to 10, or check in.
+
+To connect:
+
+1. Open [your Trakt apps](https://app.trakt.tv/settings/apps) and add a new app with any name, with the redirect URI `urn:ietf:wg:oauth:2.0:oob` (AniTrack's setup panel has a copy button).
+2. Copy the app's Client ID into **Settings → TV and Trakt → Set up**. AniTrack doesn't use the Client Secret: Trakt asks desktop apps never to send it.
+3. Press **Connect**, open Trakt's activation page, and type the code AniTrack shows. AniTrack finishes by itself once you approve.
+
+Browsing needs only the Client ID; your own lists, ratings and check-ins need the sign-in, which lasts a week and renews itself. AniTrack doesn't scrobble (that's for media players); **Check in** tells Trakt you're watching something now, and it counts as watched once it ends. AniTrack keeps under Trakt's limits and waits when Trakt asks it to.
 
 ## How to use it (OP + ED)
 
@@ -109,7 +135,7 @@ Open **Studio** in Anime Hub. It has three tabs, each with your controls on one 
 
 ## Connecting your anime accounts
 
-Everything in Anime Hub can be browsed without an account. Signing in lets AniTrack read and change your own lists. Sign in under **Settings → Hub accounts**. Each service needs a free app of your own, registered once; **Set up** on its card shows that service's steps, its exact redirect address with a copy button, and the boxes for its keys, with **Save** and **Connect** right there. Tokens and keys stay on your PC.
+Everything in Anime Hub can be browsed without an account. Signing in lets AniTrack read and change your own lists. Sign in under **Settings → Hub accounts**. Each service needs a free app of your own, registered once; **Set up** on its card shows that service's steps (each linking to the page it names), its exact redirect address with a copy button, and the boxes for its keys, with **Save** and **Connect** right there. Tokens and keys stay on your PC.
 
 <details>
 <summary><b>AniList</b></summary>
@@ -209,17 +235,18 @@ MyAnimeList lists load from MAL's own list page, then MAL's official API. Adding
 
 <p align="center"><img src="docs/screenshots/settings.png" alt="The Appearance & Style section of Settings" width="900"></p>
 
-Settings is grouped into General, OP + ED and Anime Hub:
+Settings is grouped into General, OP + ED, Anime Hub and TV:
 
 - **Music accounts:** see and manage Spotify, Apple Music and YouTube.
 - **Hub accounts:** sign in to AniList, MyAnimeList, MangaBaka and AnimeSchedule, each with its own **Set up** panel for its keys, and run the list imports.
-- **Hub preferences:** preferred site, the anime score and the manga score, hiding 18+ titles, cover size and the MAL Studio layout.
+- **Hub preferences:** preferred site, the anime score and the manga score, which sites the Profile switch offers, hiding 18+ titles, cover size and the MAL Studio layout.
 - **Hub limits & health:** where MyAnimeList's public data comes from (Tenrai, or Jikan if it returns), and each anime service's limits and whether it answers.
 - **Appearance & Style:** Dark or OLED, smooth animations, reduced blur for older graphics chips, the cover-art glow, and the order of each sidebar (drag the pages, or use the arrows).
 - **Theme Matching & Sorting:** full-length or TV-size songs, the official soundtrack fallback, a Standard or Strict cover filter, and which list statuses the Library starts on.
 - **Search Speed & API Limits:** Smart Lazy (look up only the songs on screen) or Preload, the Apple storefront, and a speed setting with a Safe Mode.
 - **Playlist & Export Defaults:** create new or add to existing, skip duplicates, and a playlist name template.
 - **Cache & Diagnostics:** how much is saved, export or import the cache, clear out-of-date items, logs, and a **Test connections** button.
+- **TV and Trakt:** the switch that shows the TV side, and your Trakt connection.
 
 Press **Ctrl+Shift+D** anywhere to open the **Performance & API** drawer. It shows request times, cache hit rates and each service's rate limits live, for the music services and for AniList, MyAnimeList, MangaBaka, AnimeSchedule and Catbox, including the rate-limit headers each service last sent.
 
@@ -259,10 +286,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-AniTrack uses data from AniList, MyAnimeList, Tenrai, MangaBaka, AnimeThemes and AnimeSchedule, and isn't affiliated with any of them. Their data stays under their own terms.
+AniTrack uses data from AniList, MyAnimeList, Tenrai, MangaBaka, AnimeThemes, AnimeSchedule and Trakt, and isn't affiliated with any of them. Their data stays under their own terms.
 
 Credits:
 - MyAnimeList's public data without keys comes through Tenrai (api.tenrai.org), which answers like Jikan. Jikan's public service closed on 1 October 2026; it can still be picked in Settings → Hub limits & health if it comes back. Profiles, friends and list updates are read from MyAnimeList's own pages.
 - Manga data comes from [MangaBaka](https://mangabaka.org) and its sources.
 - MAL Studio's theme gallery loads themes from [Theme Customiser](https://valeriolyndon.github.io/Theme-Customiser/) by Valerio Lyndon and their authors' own files when you open it; each theme keeps its author's credit.
-- Streaming service icons are from [Simple Icons](https://simpleicons.org) (CC0).
+- TV and movie data comes from [Trakt](https://trakt.tv).
+- Service and streaming icons are from [Simple Icons](https://simpleicons.org) (CC0). The marks and names belong to their owners and only show where something comes from or opens.
