@@ -19,6 +19,11 @@ on:
         description: "Branch, tag or commit of the source to build"
         required: false
         default: "main"
+      draft:
+        description: "Save the release as a draft (hidden until you press Publish on GitHub)"
+        type: boolean
+        required: false
+        default: true
 concurrency:
   group: release
   cancel-in-progress: false
@@ -82,6 +87,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ inputs.release_tag }}
+          DRAFT: ${{ inputs.draft }}
         run: |
           # The notes are this version's section of the source's CHANGELOG.md.
           $v = $env:TAG.TrimStart('v')
@@ -89,4 +95,6 @@ jobs:
           $m = [regex]::Match($text, "(?ms)^## \[?$([regex]::Escape($v))\]? [^\r\n]*\r?\n(.*?)(?=^## |\z)")
           if (-not $m.Success) { throw "CHANGELOG.md has no section for $v" }
           Set-Content -Path notes.md -Value $m.Groups[1].Value.Trim() -Encoding utf8
-          gh release create "$env:TAG" out/AniTrack.exe -R "${{ github.repository }}" --target "${{ github.sha }}" --title "AniTrack $env:TAG" --notes-file notes.md
+          $extra = @()
+          if ($env:DRAFT -eq 'true') { $extra += '--draft' }
+          gh release create "$env:TAG" out/AniTrack.exe -R "${{ github.repository }}" --target "${{ github.sha }}" --title "AniTrack $env:TAG" --notes-file notes.md @extra
