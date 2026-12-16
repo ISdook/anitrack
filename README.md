@@ -27,7 +27,7 @@ AniTrack 2.0 is two apps in one. A switch at the top of the sidebar moves betwee
 
 ### Discover, Rankings and Schedule
 
-<p align="center"><img src="docs/screenshots/discover.jpg" alt="Discover showing this season's anime as cards with their studio, source and score" width="900"></p>
+<p align="center"><img src="docs/screenshots/discover.jpg" alt="Discover showing this season's new TV anime as cards with their studio, source, score and list status" width="900"></p>
 
 - **Discover:** This Season and Next Season laid out like MyAnimeList's seasonal page, plus Trending, Top Rated, Upcoming and Search, for anime or manga.
 - **Rankings:** top airing, upcoming, movies, most popular, top rated and top manga, from MyAnimeList or AniList, with no keys needed.
@@ -62,7 +62,7 @@ AniTrack 2.0 is two apps in one. A switch at the top of the sidebar moves betwee
 
 ### Characters, People and Companies
 
-<p align="center"><img src="docs/screenshots/companies.png" alt="The Companies page listing the most favourited studios with their logos" width="900"></p>
+<p align="center"><img src="docs/screenshots/companies.jpg" alt="The Companies page listing the most favourited studios with their logos" width="900"></p>
 
 - The most loved characters, anime people and companies, in MyAnimeList's order, with a search box.
 - Their pages sort and filter their works like MyAnimeList: by popularity, date, score or your score, by your list status, and by role.
