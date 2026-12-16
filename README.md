@@ -224,6 +224,7 @@ Settings is grouped into General, OP + ED, Anime Hub and TV:
 
 - **Updates & Changelog:** what changed, and checking for a new version on request or by itself.
 - **Appearance & Style:** Dark or OLED, animations, the cover-art glow, zoom, highlight colour, title language and the order of each sidebar.
+- **Startup & tray:** start AniTrack with Windows, a tray icon by the clock, starting minimised to the tray, and whether closing the window quits AniTrack or keeps it in the tray.
 - **Cache & Diagnostics:** how much is saved, logs, an Open data folder button and a **Test connections** button.
 - **Music accounts, Theme Matching & Sorting, Search Speed & API Limits, Playlist & Export Defaults:** the OP + ED side.
 - **Hub accounts:** sign in to AniList, MyAnimeList, MangaBaka and AnimeSchedule, and run the list imports.
