@@ -214,7 +214,7 @@ Only songs found in Apple's catalog can be added. A song that isn't in your coun
 <details>
 <summary><b>MyAnimeList</b></summary>
 
-MyAnimeList lists load from MAL's own list page, then MAL's official API. Adding a free MAL client ID on the Connections screen makes this more reliable and fills gaps when an opening or ending is missing elsewhere.
+MyAnimeList lists load through MAL's official API when a MAL client ID is saved, and from MAL's own list page only without one (or when MAL's API can't read that list). Adding a free MAL client ID on the Connections screen makes this more reliable and fills gaps when an opening or ending is missing elsewhere.
 
 </details>
 
@@ -270,11 +270,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-AniTrack uses data from AniList, MyAnimeList, Tenrai, MangaBaka, AnimeThemes, AnimeSchedule and Trakt, and isn't affiliated with any of them. Their data stays under their own terms.
+AniTrack uses data from AniList, MyAnimeList, Tenrai, MangaBaka, AnimeThemes, AnimeSchedule and Trakt. AniTrack isn't affiliated with or endorsed by MyAnimeList, AniList or any of the others, and their names and data stay under their own terms.
 
 Credits:
-- MyAnimeList's public data without keys comes through Tenrai (api.tenrai.org), which answers like Jikan. Jikan's public service closed on 1 October 2026; it can still be picked in Settings → Hub limits & health if it comes back. Profiles, friends and list updates are read from MyAnimeList's own pages.
-- Manga data comes from [MangaBaka](https://mangabaka.org) and its sources.
+- MyAnimeList's public data without keys comes through Tenrai (api.tenrai.org), which answers like Jikan. Jikan's public service closed on 1 October 2026; it can still be picked in Settings → Hub limits & health if it comes back. Other people's lists come from MyAnimeList's official API when you've saved a MyAnimeList Client ID or connected MyAnimeList. Profiles, friends and list updates are read from MyAnimeList's own pages only when you open them, one page at a time, a couple of seconds apart, and other people's MyAnimeList data is kept for one day.
+- Manga data comes from [MangaBaka](https://mangabaka.org) and the sites it gathers its data from, used under [MangaBaka's non-commercial data license](https://mangabaka.org/about/data-license-noncommercial). AniTrack is free and non-commercial.
 - MAL Studio's theme gallery loads themes from [Theme Customiser](https://valeriolyndon.github.io/Theme-Customiser/) by Valerio Lyndon and their authors' own files when you open it; each theme keeps its author's credit.
 - TV and movie data comes from [Trakt](https://trakt.tv).
 - Service and streaming icons are from [Simple Icons](https://simpleicons.org) (CC0). The marks and names belong to their owners and only show where something comes from or opens.
