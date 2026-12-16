@@ -75,11 +75,16 @@ jobs:
         run: |
           New-Item -ItemType Directory -Force -Path out | Out-Null
           Copy-Item src-tauri/target/release/anitrack.exe out/AniTrack.exe
-          Get-Item out/AniTrack.exe | Select-Object Name, Length
+          # The app's updater checks the download against this before it replaces anything.
+          $h = (Get-FileHash out/AniTrack.exe -Algorithm SHA256).Hash.ToLowerInvariant()
+          Set-Content -Path out/AniTrack.exe.sha256 -Value "$h  AniTrack.exe" -Encoding ascii -NoNewline
+          Get-Item out/AniTrack.exe, out/AniTrack.exe.sha256 | Select-Object Name, Length
       - uses: actions/upload-artifact@v4
         with:
           name: AniTrack-portable
-          path: out/AniTrack.exe
+          path: |
+            out/AniTrack.exe
+            out/AniTrack.exe.sha256
           if-no-files-found: error
       - name: Publish release
         if: inputs.release_tag != ''
@@ -97,4 +102,4 @@ jobs:
           Set-Content -Path notes.md -Value $m.Groups[1].Value.Trim() -Encoding utf8
           $extra = @()
           if ($env:DRAFT -eq 'true') { $extra += '--draft' }
-          gh release create "$env:TAG" out/AniTrack.exe -R "${{ github.repository }}" --target "${{ github.sha }}" --title "AniTrack $env:TAG" --notes-file notes.md @extra
+          gh release create "$env:TAG" out/AniTrack.exe out/AniTrack.exe.sha256 -R "${{ github.repository }}" --target "${{ github.sha }}" --title "AniTrack $env:TAG" --notes-file notes.md @extra
