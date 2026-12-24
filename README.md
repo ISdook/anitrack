@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/icon.png" alt="AniTrack logo" width="128" height="128">
+  <img src="docs/icon-torii.png" alt="AniTrack logo" width="128" height="128">
 </p>
 
 <h1 align="center">AniTrack</h1>
