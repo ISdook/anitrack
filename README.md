@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/icon-torii.png" alt="AniTrack logo" width="128" height="128">
+  <img src="docs/icon-v3.png" alt="AniTrack logo" width="128" height="128">
 </p>
 
 <h1 align="center">AniTrack</h1>
@@ -10,7 +10,7 @@
 
 <p align="center"><a href="https://github.com/ISdook/anitrack/releases/latest"><b>Download AniTrack 3.0.0</b></a></p>
 
-<p align="center"><img src="docs/tour.gif" alt="A short tour of AniTrack: Discover, My List, a title page, the Schedule and the Dark, OLED and Glass styles" width="800"></p>
+<p align="center"><img src="docs/tour-33.gif" alt="A short tour of AniTrack: Discover, My List, a title page, the Schedule and the Dark, OLED and Glass styles" width="800"></p>
 
 <p align="center"><sub>The pictures on this page are rendered with made-up artwork and demo lists.</sub></p>
 
