@@ -176,5 +176,5 @@ AniTrack uses data from AniList, MyAnimeList, Tenrai, MangaBaka, AnimeThemes, An
 - Some episode pictures and names are from [TVmaze](https://www.tvmaze.com).
 - Manga data comes from [MangaBaka](https://mangabaka.org) and the sites it gathers from, used under [MangaBaka's non-commercial data license](https://mangabaka.org/about/data-license-noncommercial). AniTrack is free and non-commercial.
 - MAL Studio's theme gallery loads themes from [Theme Customiser](https://valeriolyndon.github.io/Theme-Customiser/) by Valerio Lyndon and their authors; each keeps its author's credit.
-- TV and movie data comes from [Trakt](https://trakt.tv).
+- TV and movie data comes from [Trakt](https://trakt.tv). AniTrack uses Trakt but is not endorsed or certified by Trakt.
 - Service and streaming icons are from [Simple Icons](https://simpleicons.org) (CC0). The marks belong to their owners.
