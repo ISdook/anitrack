@@ -8,7 +8,7 @@
 
 <p align="center">Your anime, manga, TV and movie lists in one Windows app, and every opening and ending you've watched as a playlist of the official songs, in episode order.</p>
 
-<p align="center"><a href="https://github.com/ISdook/anitrack/releases/latest"><b>Download AniTrack 3.0.0</b></a></p>
+<p align="center"><a href="https://github.com/ISdook/anitrack/releases/latest"><b>Download AniTrack 3.3.1</b></a></p>
 
 <p align="center"><img src="docs/tour-33.gif" alt="A short tour of AniTrack: Discover, My List, a title page, the Schedule and the Dark, OLED and Glass styles" width="800"></p>
 
@@ -107,7 +107,7 @@ With the tray icon on, a right-click opens AniTrack's own panel.
 
 ## Connecting your accounts
 
-Anime Hub can be browsed without an account. Signing in lets AniTrack read and change your lists. Each service needs a free app of your own, registered once; **Set up** on its card walks you through it, field by field. Tokens and keys stay on your PC.
+Anime Hub can be browsed without an account. Signing in lets AniTrack read and change your lists. Press **Connect** on a service, sign in and approve: AniTrack comes with its own apps. The steps below are only for using a free app of your own instead; **Set up** on each card walks you through it. Sign-ins and keys are kept on your PC.
 
 <details>
 <summary><b>AniList</b></summary>
@@ -144,7 +144,9 @@ At https://mangabaka.org/my/apps/new, create a **Native App** with the redirect 
 <details>
 <summary><b>Trakt</b></summary>
 
-Add a free app at [your Trakt apps](https://app.trakt.tv/settings/apps) with the redirect URI `urn:ietf:wg:oauth:2.0:oob`, paste its Client ID into **Settings → TV and Trakt**, press **Connect** and type the code AniTrack shows.
+Nothing to register: turn TV on in **Settings → TV and Trakt**, press **Connect** and type the code AniTrack shows at Trakt.
+
+To use your own app instead, add a free one at [your Trakt apps](https://app.trakt.tv/settings/apps) with the redirect URI `urn:ietf:wg:oauth:2.0:oob`, paste its Client ID into **Settings → TV and Trakt**, press **Connect** and type the code AniTrack shows.
 
 </details>
 
