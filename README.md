@@ -10,7 +10,7 @@
 
 <p align="center"><a href="https://github.com/ISdook/anitrack/releases/latest"><b>Download AniTrack 3.3.3</b></a></p>
 
-<p align="center"><sub>Every picture on this page was taken on Windows with no account signed in: one in Shiori, the rest in AniTrack 3.3.3. Covers, titles and songs belong to their owners.</sub></p>
+<p align="center"><sub>Every picture on this page was taken in AniTrack on Windows: in 3.3.3 with no account signed in, apart from the Open in Shiori one, which shows a signed-in My List. Covers, titles and songs belong to their owners.</sub></p>
 
 ## Contents
 
@@ -107,9 +107,13 @@ Press **Open in Blend** on a title and AniTrack shows every episode and sends th
 
 [**Download Shiori from Shelf**](https://iiipingo.dev/shelf/)
 
-<p align="center"><img src="docs/screenshots/shiori.jpg" alt="Shiori's Home page, showing trending manga" width="900"></p>
+<p align="center"><img src="docs/screenshots/shiori-my-list.jpg" alt="Manga in My List, each cover with the Shiori icon in its corner" width="900"></p>
 
-Press **Open in Shiori** on a manga, manhwa or manhua and Shiori opens it from your library there, or searches for it. If Shiori is closed, AniTrack starts it. You connect the two once, in **Settings → Companion apps**.
+Connect the two once, in **Settings → Companion apps**. Then:
+
+- **From AniTrack:** press the Shiori icon on a manga cover in My List, or **Open in Shiori** on the manga's page. Shiori opens it from your library there, or searches for it. If Shiori is closed, AniTrack starts it.
+- **From Shiori:** **Open in AniTrack** opens that manga's page here.
+- **Your sign-ins:** if you allow it, Shiori uses your AniList, MyAnimeList and MangaBaka sign-ins from AniTrack. You can stop that any time in the same place.
 
 ## TV and movies
 
