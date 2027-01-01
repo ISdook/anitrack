@@ -10,7 +10,7 @@
 
 <p align="center"><a href="https://github.com/ISdook/anitrack/releases/latest"><b>Download AniTrack 3.3.3</b></a></p>
 
-<p align="center"><sub>Every picture on this page was taken in AniTrack 3.3.3 on Windows, with no account signed in. Covers, titles and songs belong to their owners.</sub></p>
+<p align="center"><sub>Every picture on this page was taken on Windows with no account signed in: one in Shiori, the rest in AniTrack 3.3.3. Covers, titles and songs belong to their owners.</sub></p>
 
 ## Contents
 
@@ -18,6 +18,7 @@
 - [When you sign in](#when-you-sign-in)
 - [Anime Hub](#anime-hub)
 - [Open in Blend](#open-in-blend)
+- [Open in Shiori](#open-in-shiori)
 - [TV and movies](#tv-and-movies)
 - [OP + ED: playlists of your openings and endings](#op--ed-playlists-of-your-openings-and-endings)
 - [Download and run](#download-and-run)
@@ -99,6 +100,16 @@ The pictures here use Glass. This is how Dark and OLED look:
 <p align="center"><img src="docs/screenshots/blend-picker.jpg" alt="Open in Blend: the episode picker with the Show fillers switch" width="900"></p>
 
 Press **Open in Blend** on a title and AniTrack shows every episode and sends the one you pick to Blend. Filler and mixed episodes are labelled, and **Show fillers** hides the filler ones.
+
+## Open in Shiori
+
+**What is Shiori?** A separate Windows manga reader, from the maker of AniTrack. It isn't part of AniTrack and you don't need it: the **Open in Shiori** button only shows once Shiori is connected to AniTrack on your PC.
+
+**Shiori is coming soon.**
+
+<p align="center"><img src="docs/screenshots/shiori.jpg" alt="Shiori's Home page, showing trending manga" width="900"></p>
+
+Press **Open in Shiori** on a manga, manhwa or manhua and Shiori opens it from your library there, or searches for it. If Shiori is closed, AniTrack starts it. You connect the two once, in **Settings → Companion apps**.
 
 ## TV and movies
 
