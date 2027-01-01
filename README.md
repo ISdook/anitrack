@@ -10,9 +10,7 @@
 
 <p align="center"><a href="https://github.com/ISdook/anitrack/releases/latest"><b>Download AniTrack 3.3.3</b></a></p>
 
-<p align="center"><img src="docs/tour.gif" alt="A short tour of AniTrack before signing in: Discover, a title page, Open in Blend, the Schedule, OP + ED, TV, Rankings and Settings" width="800"></p>
-
-<p align="center"><sub>Every picture on this page is AniTrack with no account signed in. The artwork, titles, names, scores and songs in them are made up.</sub></p>
+<p align="center"><sub>Every picture on this page was taken in AniTrack 3.3.3 on Windows, with no account signed in. Covers, titles and songs belong to their owners.</sub></p>
 
 ## Contents
 
@@ -35,7 +33,7 @@ Install AniTrack and you can already:
 - look up a public MyAnimeList or AniList profile by user name
 - turn openings and endings into a song list: load a public list by user name, import a MyAnimeList export or paste anime links, then preview, copy or save as CSV
 - turn **TV** on and browse trending shows and movies
-- pick an episode to send to [Blend](#open-in-blend), if you have it
+- pick an episode to send to [Blend](#open-in-blend), a separate anime player, if you have it
 - choose your style: Dark, OLED or Glass, with your own text size and motion
 
 ## When you sign in
@@ -57,15 +55,15 @@ With AniList and MyAnimeList both connected, **Sync now** and **Keep in sync** c
 
 ### Discover, Rankings and Schedule
 
-<p align="center"><img src="docs/screenshots/discover.jpg" alt="Discover with Continue Watching and this season's anime" width="900"></p>
+<p align="center"><img src="docs/screenshots/discover.jpg" alt="Discover, showing trending anime with their scores" width="900"></p>
 
 - **Discover:** Continue Watching on top, then Trending, This Season, Next Season, Top Rated, Upcoming and Search, for anime or manga.
 - **Rankings:** top airing, upcoming, movies, most popular, top rated and top manga, from MyAnimeList or AniList.
 - **Schedule:** a week grid with countdowns and streaming links, in your own time zone.
 
-<p align="center"><img src="docs/screenshots/schedule-dark.jpg" alt="The weekly Schedule in the Dark style" width="900"></p>
+<p align="center"><img src="docs/screenshots/schedule.jpg" alt="The weekly Schedule" width="900"></p>
 
-<p align="center"><img src="docs/screenshots/rankings-oled.jpg" alt="Rankings in the OLED style" width="900"></p>
+<p align="center"><img src="docs/screenshots/rankings.jpg" alt="Rankings, showing the top rated anime" width="900"></p>
 
 ### My List, kept in sync
 
@@ -75,7 +73,7 @@ With AniList and MyAnimeList both connected, **Sync now** and **Keep in sync** c
 
 ### Title pages
 
-<p align="center"><img src="docs/screenshots/title-page.jpg" alt="A title page with scores, the next episode and links to MyAnimeList and AniList" width="900"></p>
+<p align="center"><img src="docs/screenshots/title-page.jpg" alt="A title page with scores, Open in Blend, the trailer and links to MyAnimeList and AniList" width="900"></p>
 
 Every anime and manga page has its scores and ranks, characters, staff, related works, reviews, the trailer, your friends' scores and your own list entry.
 
@@ -85,11 +83,22 @@ Profiles, Activity, Friends, Characters, People and Companies are there too, and
 
 <p align="center"><img src="docs/screenshots/appearance.jpg" alt="Appearance and Style settings: Dark, OLED or Glass, text size, motion and glass clarity" width="900"></p>
 
+The pictures here use Glass. This is how Dark and OLED look:
+
+<p align="center">
+  <img src="docs/screenshots/schedule-dark.jpg" alt="The Schedule in the Dark style" width="49%">
+  <img src="docs/screenshots/rankings-oled.jpg" alt="Rankings in the OLED style" width="49%">
+</p>
+
 ## Open in Blend
 
-<p align="center"><img src="docs/screenshots/blend-picker.jpg" alt="Open in Blend: the episode picker with Mixed and Filler labels" width="900"></p>
+**What is Blend?** A separate Windows media player for anime, made by iiiPingo. It isn't part of AniTrack and you don't need it: the **Open in Blend** button only shows if Blend is installed on your PC.
 
-With the Blend player installed, **Open in Blend** shows every episode and sends the one you pick to Blend. Filler and mixed episodes are labelled, and **Show fillers** hides the filler ones.
+[**Download Blend from Shelf**](https://iiipingo.dev/shelf/)
+
+<p align="center"><img src="docs/screenshots/blend-picker.jpg" alt="Open in Blend: the episode picker with the Show fillers switch" width="900"></p>
+
+Press **Open in Blend** on a title and AniTrack shows every episode and sends the one you pick to Blend. Filler and mixed episodes are labelled, and **Show fillers** hides the filler ones.
 
 ## TV and movies
 
@@ -118,8 +127,6 @@ Good to know:
 
 - AniTrack needs Microsoft Edge WebView2, which is part of Windows 11 and up-to-date Windows 10.
 - The files aren't code-signed, so Windows SmartScreen may say "Windows protected your PC". Click **More info**, then **Run anyway**.
-
-<p align="center"><img src="docs/screenshots/tray.jpg" alt="The tray panel with search, Anime Hub, OP + ED and Quit" width="300"></p>
 
 With the tray icon on, a right-click opens AniTrack's own panel.
 
