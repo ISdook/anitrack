@@ -105,7 +105,7 @@ Press **Open in Blend** on a title and AniTrack shows every episode and sends th
 
 **What is Shiori?** A separate Windows manga reader, from the maker of AniTrack. It isn't part of AniTrack and you don't need it: the **Open in Shiori** button only shows once Shiori is connected to AniTrack on your PC.
 
-**Shiori is coming soon.**
+[**Download Shiori from Shelf**](https://iiipingo.dev/shelf/)
 
 <p align="center"><img src="docs/screenshots/shiori.jpg" alt="Shiori's Home page, showing trending manga" width="900"></p>
 
